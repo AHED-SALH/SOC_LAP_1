@@ -184,6 +184,4 @@ The collected evidence provides a foundation for incident response, threat hunti
 | E-04 | VirusTotal analysis reports |
 | E-05 | Static malware analysis screenshots |
 
----
 
-**Disclaimer:** This project was conducted for educational and cybersecurity research purposes in a controlled analysis environment.
